@@ -1,0 +1,37 @@
+{
+  "name": "line-label-positioner",
+  "version": "1.0.0",
+  "description": "Pick label positions for lines on a map, on a stretch that stays clear of the other lines.",
+  "license": "MIT",
+  "author": "Yigit Han Eroglu",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "map",
+    "labels",
+    "geojson",
+    "routes",
+    "linestring"
+  ],
+  "repository": "github:yigithaneroglu/line-label-positioner",
+  "dependencies": {
+    "cheap-ruler": "^4.1.1",
+    "rbush": "^4.0.1"
+  },
+  "devDependencies": {
+    "@types/rbush": "^4.0.0",
+    "typescript": "^7.0.2"
+  }
+}
